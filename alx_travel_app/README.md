@@ -66,7 +66,7 @@ All core endpoints are exposed under the `/api/` prefix via a DRF `DefaultRouter
 
 ---
 
-## 📘 Swagger / API Documentation
+## Swagger / API Documentation
 
 Swagger UI is provided using **drf_yasg** and is already wired up in the project `urls.py`:
 
@@ -79,7 +79,7 @@ From this page you can:
 
 ---
 
-## ▶️ Running the Project
+## ▶Running the Project
 
 From the `alx_travel_app` directory:
 
@@ -94,7 +94,7 @@ Then open:
 
 ---
 
-## ✅ Quick Manual Testing (with curl or Postman)
+## Quick Manual Testing (with curl or Postman)
 
 - **List all listings**
 
@@ -114,7 +114,7 @@ You can also use **Postman** to exercise all CRUD operations on `/api/listings/`
 
 ---
 
-## 📝 Notes
+## Notes
 
 - This 0x01 task focuses specifically on **API viewsets**, **router-based URLs**, and **Swagger documentation**.
 - The underlying models, serializers, and seed command come from the previous 0x00 iteration.
